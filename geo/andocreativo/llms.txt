@@ -1,0 +1,60 @@
+# Ando Creativo
+
+> Agencia de marketing digital y performance para ecommerce, con base en Santiago de Chile. Desde 2020 ayuda a marcas y tiendas online, desde las que recién parten hasta las que ya venden y quieren escalar, a vender más sin perder rentabilidad. Gestiona Meta Ads y Google Ads, crea contenido para anuncios, desarrolla y migra tiendas Shopify y hace email marketing. Fundador y director: Emilio López.
+
+## Datos clave
+
+- Ubicación: Santiago, Chile. Atiende a marcas en todo Chile.
+- Especialidad: ecommerce y performance (ventas y rentabilidad, no solo alcance).
+- Forma de trabajo: fee mensual fijo según servicios y canales, mes a mes y sin permanencia. Se cotiza después de una primera reunión.
+- Inversión en publicidad recomendada: desde $500.000 CLP al mes, aparte del fee.
+- Las cuentas publicitarias (Meta, Google) y los datos quedan siempre a nombre del cliente.
+- Método en cinco etapas: Auditar, Planificar, Implementar, Optimizar, Medir y escalar.
+- Más de 20 marcas activas y más de 40 ecommerce acompañados en su crecimiento.
+- Algunas marcas con las que ha trabajado: Sheraton, Hotel Casa Zapallar, Coolbet, Macron, Reusch, Molten, Mitre, Sportway, Noa Joyas, Full Figure, Turkuaz, Cassiopea, Cabrón Taquería.
+- Herramientas: Shopify, Omnisend, Revie, Manychat. Perfil de agencia partner en Omnisend.
+- Contacto: WhatsApp +56 9 5395 9321 · emilio@andocreativo.cl · https://andocreativo.cl/
+
+## Servicios
+
+- [Paid Media (Meta Ads y Google Ads)](https://andocreativo.cl/paid-media/): campañas para ecommerce, marcas y servicios con el objetivo de que cada venta cueste menos de lo que deja. Incluye cálculo del CAC máximo a partir del margen, remarketing, Search, Shopping y Performance Max, revisión del checkout y reportes.
+- [Auditoría de anuncios](https://andocreativo.cl/auditoria-de-anuncios/): revisión de campañas, medición, web y ventas reales para marcas con un costo por venta alto o que quieren una segunda opinión. Entrega un informe priorizado por impacto y un plan de acción.
+- [Creación de contenido](https://andocreativo.cl/creacion-de-contenido/): gráficas y videos cortos (15–20 segundos) para anuncios, redes y email, fotos reales retocadas y guía para salir en cámara.
+- [Desarrollo web](https://andocreativo.cl/desarrollo-web/): tiendas Shopify y sitios web (también WordPress) con catálogo, pagos, envíos, fichas de producto, reseñas y checkout probado, pensados para convertir.
+- [Migración a Shopify](https://andocreativo.cl/migracion-a-shopify/): migración desde WooCommerce u otras plataformas con productos, variantes, SKU, stock, precios, categorías y SEO, revisando producto por producto y con compra de prueba.
+- [Email marketing](https://andocreativo.cl/email-marketing/): flujos automáticos (bienvenida, carrito abandonado, recompra, reactivación) y campañas semanales para ecommerce, incluida la validación del dominio de envío.
+
+## Casos de éxito
+
+- [Ecommerce de lencería en Chile](https://andocreativo.cl/caso-lenceria-ecommerce-chile/): escalar ventas sin perder margen. Con Meta Ads (prospección, catálogo dinámico y remarketing) y Google Ads (Shopping y dinámicas), midiendo contra ventas reales de Shopify, llegó a un MER cercano a 11x, +9,8% de clientes nuevos, una conversión de 2,35% a 2,45% y campañas dinámicas en Google con ROAS sobre 15x.
+
+## Sobre la agencia
+
+- [Nosotros](https://andocreativo.cl/nosotros/): quiénes somos, cómo trabajamos y resultados.
+- [Tu Número de Oro](https://andocreativo.cl/tu-numero-de-oro/): ebook de 76 páginas sobre cuánto pagar por cada venta en Meta Ads, con una planilla calculadora de CAC y ROAS.
+
+## Guías (blog)
+
+- [¿Cuánto cuesta una agencia de marketing digital en Chile?](https://andocreativo.cl/blog/cuanto-cuesta-una-agencia-de-marketing-digital-en-chile/)
+- [Cómo elegir una agencia de Meta Ads](https://andocreativo.cl/blog/como-elegir-una-agencia-de-meta-ads/)
+- [¿Cuánto cuesta Google Ads en Chile?](https://andocreativo.cl/blog/cuanto-cuesta-google-ads-en-chile/)
+- [Meta Ads o Google Ads para ecommerce](https://andocreativo.cl/blog/meta-ads-o-google-ads-para-ecommerce/)
+- [Google Ads para ecommerce](https://andocreativo.cl/blog/google-ads-para-ecommerce/)
+- [¿Cuánto invertir en publicidad para un ecommerce?](https://andocreativo.cl/blog/cuanto-invertir-en-publicidad-ecommerce/)
+- [Cómo calcular tu CAC máximo](https://andocreativo.cl/blog/como-calcular-tu-cac-maximo/)
+- [ROAS de equilibrio en Meta Ads](https://andocreativo.cl/blog/roas-de-equilibrio-meta-ads/)
+- [Por qué tus ventas no aparecen en Meta Ads](https://andocreativo.cl/blog/ventas-no-aparecen-en-meta-ads/)
+- [Migrar de WooCommerce a Shopify](https://andocreativo.cl/blog/migrar-de-woocommerce-a-shopify/)
+- [Email marketing para tiendas online](https://andocreativo.cl/blog/email-marketing-para-tiendas-online/)
+- [WhatsApp marketing para tiendas online](https://andocreativo.cl/blog/whatsapp-marketing-tiendas-online/)
+- [AEO y GEO en Chile: cuánto cuesta](https://andocreativo.cl/blog/aeo-geo-chile-cuanto-cuesta/)
+- [Aparecer en la búsqueda de tu competencia con Google Ads](https://andocreativo.cl/blog/aparecer-busqueda-competencia-google-ads/)
+- [Cómo subir el ticket promedio de tu tienda online](https://andocreativo.cl/blog/subir-ticket-promedio-tienda-online/)
+
+## Opcional
+
+- [Campañas de Black Friday y Cyber Monday](https://andocreativo.cl/blog/campanas-black-friday-cyber-monday/)
+- [Checklist Black Friday para tienda online](https://andocreativo.cl/blog/checklist-black-friday-tienda-online/)
+- [Descuentos de Black Friday por categoría](https://andocreativo.cl/blog/descuentos-black-friday-por-categoria/)
+- [Regalo con compra en Black Friday](https://andocreativo.cl/blog/regalo-con-compra-black-friday/)
+- [Sitemap XML](https://andocreativo.cl/sitemap_index.xml)
